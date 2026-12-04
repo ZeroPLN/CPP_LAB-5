@@ -1,5 +1,5 @@
 ## ЛБ №5
-## Группа: Ит-6-2025 (ЛА-4)
+## Группа: Ит-7-2025 (ЛА-2)
 ## ФИО: Рясин Владимир Алексеевич
 ## Вариант 15
 ## Описание ЛБ
@@ -35,6 +35,8 @@
 
 ### Тестирование:
 
+<img width="590" height="205" alt="image" src="https://github.com/user-attachments/assets/b2dd53b6-88f2-4682-9f19-4ea0300c74c5" />
+
 
 ### Задание 2.15
 
@@ -53,6 +55,8 @@
 
 ### Тестирование:
 
+<img width="607" height="554" alt="image" src="https://github.com/user-attachments/assets/99d97704-aa16-4e94-b7c2-4c80ea6c6ee7" />
+
 
 ### Задание 4.15
 
@@ -69,6 +73,8 @@
 7. Повторять действия до конца файла и закрыть файлы.
 
 ### Тестирование:
+
+<img width="524" height="349" alt="image" src="https://github.com/user-attachments/assets/06b48a36-2f2e-4328-946c-92dcb7957ec1" />
 
 
 ### Задание 5.15
@@ -87,4 +93,6 @@
 8. Вывести первый элемент, минимальный элемент и их сумму на экран.
 
 ### Тестирование:
+
+<img width="536" height="323" alt="image" src="https://github.com/user-attachments/assets/5eef18c6-b99b-4b45-96a6-7cab8297d629" />
 
